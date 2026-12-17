@@ -21,14 +21,14 @@ Também estudei HTTP e o fluxo de versionamento com Git (repositórios, commits 
 
 | Projeto | Descrição | Links |
 |---|---|---|
-| **Portfólio pessoal** | Site com apresentação, projetos e certificados | [Ver site]((https://jo-sand-two.vercel.app/)) · [Código](https://github.com/joaocdsf16-lab/jo) |
+| **Portfólio pessoal** | Site com apresentação, projetos e certificados | [Ver site]https://jo-sand-two.vercel.app/ · [Código](https://github.com/joaocdsf16-lab/jo) |
 | **Formulário de inscrição Trilhas** | Formulário com validação de CPF, e-mail, telefone e data de nascimento | [Ver site](https://atividadetrilhas.vercel.app/) · [Código](https://github.com/joaocdsf16-lab/atividadetrilhas) |
 
 ## Interesses
 
-- 🌐 Front-end
-- 📡 Redes
-- 📊 Dados
+- Front-end
+- Redes
+- Dados
 
 ## Contato
 
