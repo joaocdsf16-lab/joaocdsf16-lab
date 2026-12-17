@@ -1,6 +1,6 @@
 # Olá, eu sou o João Custodio!
 
-Estudante de **Engenharia da Computação**, 21 anos, em busca de crescer na área de tecnologia. Tenho interesse em **redes**, **front-end** e **dados**, e estou construindo minha base como desenvolvedor web.
+Estudante de **Engenharia da Computação**, 21 anos, em busca de crescer na área de tecnologia. Tenho interesse em **redes**, **front-end** e **banco de dados**, e estou construindo minha base como desenvolvedor web.
 
 ## Trajetória
 
@@ -21,14 +21,14 @@ Também estudei HTTP e o fluxo de versionamento com Git (repositórios, commits 
 
 | Projeto | Descrição | Links |
 |---|---|---|
-| **Portfólio pessoal** | Site com apresentação, projetos e certificados | Site: https://jo-sand-two.vercel.app/ · Código: https://github.com/joaocdsf16-lab/jo |
-| **Formulário de inscrição Trilhas** | Formulário com validação de CPF, e-mail, telefone e data de nascimento | Site: https://atividadetrilhas.vercel.app/ · Código:https://github.com/joaocdsf16-lab/atividadetrilhas |
+| **Portfólio pessoal** | Site com apresentação, projetos e certificados | Site: https://jo-sand-two.vercel.app/ Código: https://github.com/joaocdsf16-lab/jo |
+| **Formulário de inscrição Trilhas** | Formulário com validação de CPF, e-mail, telefone e data de nascimento | Site: https://atividadetrilhas.vercel.app/   Código:https://github.com/joaocdsf16-lab/atividadetrilhas |
 
 ## Interesses
 
 - Front-end
 - Redes
-- Dados
+- Banco de Dados
 
 ## Contato
 
